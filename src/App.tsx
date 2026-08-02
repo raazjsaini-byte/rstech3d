@@ -5,6 +5,7 @@ import { Interactive3DShowcase } from './components/Interactive3DShowcase';
 import { ServicesSection } from './components/ServicesSection';
 import { CostEstimator } from './components/CostEstimator';
 import { PortfolioGrid } from './components/PortfolioGrid';
+import { AdUnit } from './components/AdUnit';
 import { InstagramReels } from './components/InstagramReels';
 import { TestimonialsSection } from './components/TestimonialsSection';
 import { ContactSection } from './components/ContactSection';
@@ -67,6 +68,9 @@ export default function App() {
 
         {/* Featured Portfolio & Client Work */}
         <PortfolioGrid />
+
+        {/* Google AdSense Unit */}
+        <AdUnit />
 
         {/* Instagram Reels & Video Content */}
         <InstagramReels />
